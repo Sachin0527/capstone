@@ -1,0 +1,14 @@
+# Dependency directories
+node_modules/
+
+# Build artifacts
+dist/
+build/
+coverage/
+
+# OS/IDE files
+.idea/
+.vscode/
+
+# Config/manifest files that shouldn't be formatted
+package-lock.json
